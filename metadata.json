@@ -1,0 +1,6 @@
+{
+  "name": "GENBOOKDUNIA — Tahap 1 (GENEDU)",
+  "description": "GENBOOKDUNIA Final Publikasi (Tahap 1–3): Perpustakaan, Studio Buku, PDF, AI, Kurikulum PAUD–S3 & 5 Bahasa, Kuis Tanpa Batas, API Vault Hybrid AI, PIN Guru/Ortu, Sertifikat Internal PT GENVAR WORLD, Owner CMS Panel (PIN Pemilik 9999), Referensi Resmi Pemerintah, dan Menu Titik Tiga modul.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
