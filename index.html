@@ -2,6 +2,13 @@
 <html lang="id"><head><meta charset="utf-8"><title>GENBOOKDUNIA — Platform Literasi, Studio & Edukasi Terpadu</title>
 <meta name="claude:search" content="Aplikasi catatan bernama GENBOOKDUNIA. Perpustakaan sampul buku dari galeri foto, ketuk untuk membuka halaman catatan seperti buku, plus struktur organisasi yang bisa diedit. Tampilan gelap seperti aplikasi Octary.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f172a">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="GENBOOKDUNIA">
+<link rel="icon" type="image/svg+xml" href="./icon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
 <style>
 :root{--bg:#0b1020;--card:#151b30;--line:#252d4a;--tx:#eef1fb;--mu:#8b94b3;--ac:#e8334a;--gold:#f2b84b;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media(prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f4f5fa;--card:#fff;--line:#dfe2ee;--tx:#1a1f36;--mu:#6b7390}}
@@ -349,18 +356,18 @@ header .logo{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;bor
 
 
 /* ===== TAHAP 4: HALAMAN PEMBUKAAN LIVE MOTION REALISTIC & MASKOT GENVI INTERAKTIF ===== */
-#gbIntroStage{--gb-cover:url('assets/aistudio/file_000000007f3c8211bf793ff19d3f3cbf_284066ac.png');position:fixed;inset:0;z-index:480;overflow:hidden;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 24%,#0e4170 0%,#071b33 52%,#030712 100%);color:#f8fafc;font:15px/1.5 Figtree,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;perspective:2200px;transition:opacity .88s cubic-bezier(.22,1,.36,1),visibility 0s}
+#gbIntroStage{--gb-cover:url('./assets/aistudio/file_000000007f3c8211bf793ff19d3f3cbf_284066ac.png');position:fixed;inset:0;z-index:480;overflow:hidden;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 24%,#0e4170 0%,#071b33 52%,#030712 100%);color:#f8fafc;font:15px/1.5 Figtree,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;perspective:2200px;transition:opacity .88s cubic-bezier(.22,1,.36,1),visibility 0s}
 #gbIntroStage.is-opening{opacity:0;pointer-events:none}
 #gbIntroStage.is-done{display:none!important;visibility:hidden;pointer-events:none}
 .gb-intro-ambient{position:absolute;inset:-6%;background-image:var(--gb-cover);background-position:center;background-size:cover;background-repeat:no-repeat;filter:blur(26px) saturate(1.22) brightness(.44);transform:scale(1.1);animation:gbAmbientBreath 16s ease-in-out infinite alternate;pointer-events:none}
 .gb-intro-vignette{position:absolute;inset:0;background:radial-gradient(circle at 50% 42%,transparent 35%,rgba(2,6,23,.68) 100%);pointer-events:none}
 #gbIntroParticles{position:fixed;inset:0;width:100%;height:100%;z-index:4;pointer-events:none}
 .gb-intro-stage{position:relative;z-index:3;width:100%;height:100%;display:flex;align-items:center;justify-content:center;padding:12px 12px 156px;perspective:2200px;transform-style:preserve-3d}
-.gb-book-leaf{position:relative;width:min(96vw,136dvh);max-width:1320px;aspect-ratio:3/2;border-radius:16px 22px 22px 16px;overflow:hidden;transform-origin:left center;transform-style:preserve-3d;box-shadow:0 32px 86px rgba(0,0,0,.72),0 0 0 1px rgba(255,255,255,.22),inset 10px 0 24px rgba(0,0,0,.35);transform:perspective(2200px) translateY(var(--fy,0px)) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) scale(var(--pz,0.96));transition:opacity .82s ease,box-shadow .9s ease;will-change:transform,opacity}
+.gb-book-leaf{position:relative;width:min(96vw,calc((100dvh - 170px) * 1.5),1320px);min-width:260px;aspect-ratio:3/2;border-radius:16px 22px 22px 16px;overflow:hidden;transform-origin:left center;transform-style:preserve-3d;box-shadow:0 32px 86px rgba(0,0,0,.72),0 0 0 1px rgba(255,255,255,.22),inset 10px 0 24px rgba(0,0,0,.35);transform:perspective(2200px) translateY(var(--fy,0px)) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) scale(var(--pz,0.96));transition:opacity .82s ease,box-shadow .9s ease;will-change:transform,opacity}
 .gb-book-leaf::before{content:"";position:absolute;top:0;bottom:0;left:0;width:20px;z-index:7;background:linear-gradient(90deg,rgba(255,255,255,.32),rgba(2,6,23,.5) 38%,transparent);pointer-events:none}
 .gb-book-leaf::after{content:"";position:absolute;top:4px;bottom:4px;right:0;width:6px;z-index:7;background:linear-gradient(90deg,transparent,rgba(253,230,138,.48));pointer-events:none}
 #gbIntroStage.is-opening .gb-book-leaf{transition:transform .9s cubic-bezier(.22,1,.36,1),opacity .82s ease!important;transform:perspective(2200px) rotateY(-108deg) translateZ(36px) scale(1.05)!important;opacity:0}
-.gb-cover-img{position:relative;z-index:1;display:block;width:100%;height:100%;object-fit:cover;user-select:none;-webkit-user-drag:none}
+.gb-cover-img{position:relative;z-index:1;display:block;width:100%;height:100%;object-fit:cover;opacity:1;visibility:visible;background:#0b2b52;user-select:none;-webkit-user-drag:none}
 /* Lapisan bernapas & mengangguk halus khusus area karakter Genvi di tengah sampul */
 .gb-cover-breathe{position:absolute;inset:0;z-index:2;background-image:var(--gb-cover);background-position:center;background-size:cover;background-repeat:no-repeat;pointer-events:none;-webkit-mask-image:radial-gradient(ellipse 39% 46% at 49% 47%,#000 54%,transparent 92%);mask-image:radial-gradient(ellipse 39% 46% at 49% 47%,#000 54%,transparent 92%);transform-origin:50% 62%;animation:gbMascotBreathe 2.9s ease-in-out infinite alternate;will-change:transform}
 /* Lapisan goyang angin lembut pada area dedaunan hutan kiri & kanan bawah sampul */
@@ -412,7 +419,7 @@ header .logo{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;bor
 #gbEnterBtn:focus-visible{outline:3px solid #fde047;outline-offset:3px}
 @media(max-width:640px){
   .gb-intro-stage{padding:10px 8px 186px}
-  .gb-book-leaf{width:96vw}
+  .gb-book-leaf{width:min(96vw,calc((100dvh - 196px) * 1.5))}
   .gb-genvi-lane{height:82px}
   #gbGenviSprite{width:64px;height:70px}
   #gbIntroBubble{bottom:76px;font-size:12.5px;padding:8px 12px}
@@ -441,7 +448,7 @@ header .logo{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;bor
 
   <div class="gb-intro-stage">
     <div class="gb-book-leaf" id="gbBookLeaf">
-      <img class="gb-cover-img" src="assets/aistudio/file_000000007f3c8211bf793ff19d3f3cbf_284066ac.png" alt="Sampul GENBOOKDUNIA — Ensiklopedia Seluruh Alam &amp; Dunia Binatang oleh PT GENVAR WORLD" draggable="false" />
+      <img class="gb-cover-img" src="./assets/aistudio/file_000000007f3c8211bf793ff19d3f3cbf_284066ac.png" alt="Sampul GENBOOKDUNIA — Ensiklopedia Seluruh Alam &amp; Dunia Binatang oleh PT GENVAR WORLD" draggable="false" />
       <div class="gb-cover-breathe" aria-hidden="true"></div>
       <div class="gb-foliage-sway left" aria-hidden="true"></div>
       <div class="gb-foliage-sway right" aria-hidden="true"></div>
@@ -1290,12 +1297,27 @@ document.documentElement.style.overflow='hidden';draw();ind();addEventListener('
     ov.classList.add('show');
     prewarmExportAssets();
   }
+  function fetchFirstOk(urls,asType){
+    var i=0;
+    function next(){
+      while(i<urls.length&&!urls[i])i++;
+      if(i>=urls.length)return Promise.resolve(null);
+      var u=urls[i++];
+      return fetch(u).then(function(r){
+        if(!r.ok)return next();
+        return asType==='text'?r.text():r.blob();
+      }).catch(function(){return next()});
+    }
+    return next();
+  }
   function prewarmExportAssets(){
     if(expCache.ready||expCache.busy)return Promise.resolve(expCache);
     expCache.busy=true;
+    var htmlCandidates=['./'+FINAL_HTML_REL,'./index.html','/genbookdunia/'+FINAL_HTML_REL,'/genbookdunia/index.html'];
+    var coverCandidates=[window.__gbResolvedCoverUrl,'./'+COVER_REL,'/genbookdunia/'+COVER_REL,'./public/'+COVER_REL,'/genbookdunia/public/'+COVER_REL,'/'+COVER_REL,'/public/'+COVER_REL];
     return Promise.all([
-      fetch(FINAL_HTML_REL).then(function(r){return r.ok?r.text():''}).catch(function(){return ''}),
-      fetch(COVER_REL).then(function(r){return r.ok?r.blob():null}).catch(function(){return null})
+      fetchFirstOk(htmlCandidates,'text'),
+      fetchFirstOk(coverCandidates,'blob')
     ]).then(function(res){
       var txt=res[0],imgBlob=res[1];
       if(txt){
@@ -1319,12 +1341,15 @@ document.documentElement.style.overflow='hidden';draw();ind();addEventListener('
     });
   }
   function injectBakedCms(html){
-    var out=html.replace(/<script[^>]*id="gb-baked-cms"[^>]*>[\s\S]*?<\/script>/gi,'');
+    var reBaked=new RegExp('<'+'script[^>]*id="gb-baked-cms"[^>]*>[\\s\\S]*?</scr'+'ipt>','gi');
+    var out=html.replace(reBaked,'');
     var hasCmsData=CMS&&(CMS.modules.length||CMS.library.length||CMS.pins.length||CMS.refs.length);
     if(hasCmsData){
       var bakedPayload=JSON.stringify({pins:CMS.pins,modules:CMS.modules,library:CMS.library,refs:CMS.refs}).replace(/<\//g,'<\\/');
-      var bakedTag='<script type="application/json" id="gb-baked-cms">'+bakedPayload+'</scr'+'ipt>';
-      if(out.indexOf('</body>')!==-1)out=out.replace('</body>',bakedTag+'\n</body>');
+      var bakedTag='<'+'script type="application/json" id="gb-baked-cms">'+bakedPayload+'</scr'+'ipt>';
+      var bodyClose='</bo'+'dy>';
+      var pos=out.lastIndexOf(bodyClose);
+      if(pos!==-1)out=out.slice(0,pos)+bakedTag+'\n'+out.slice(pos);
       else out+=bakedTag;
     }
     return out;
@@ -1333,14 +1358,29 @@ document.documentElement.style.overflow='hidden';draw();ind();addEventListener('
     var base=expCache.rawHtml||buildCleanDomHtml();
     var uri=expCache.coverUri||imgElToDataUri();
     if(uri){
-      base=base
-        .split("url('"+COVER_REL+"')").join("url('"+uri+"')")
-        .split('url("'+COVER_REL+'")').join('url("'+uri+'")')
-        .split("url('/"+COVER_REL+"')").join("url('"+uri+"')")
-        .split('url("/'+COVER_REL+'")').join('url("'+uri+'")')
-        .split('src="'+COVER_REL+'"').join('src="'+uri+'"')
-        .split('src="/'+COVER_REL+'"').join('src="'+uri+'"');
+      var targets=[
+        './'+COVER_REL,
+        COVER_REL,
+        '/'+COVER_REL,
+        '/genbookdunia/'+COVER_REL,
+        './public/'+COVER_REL,
+        'public/'+COVER_REL,
+        '/public/'+COVER_REL,
+        '/genbookdunia/public/'+COVER_REL,
+        window.__gbResolvedCoverUrl
+      ];
+      targets.forEach(function(p){
+        if(!p)return;
+        base=base
+          .split("url('"+p+"')").join("url('"+uri+"')")
+          .split('url("'+p+'")').join('url("'+uri+'")')
+          .split('src="'+p+'"').join('src="'+uri+'"');
+      });
     }
+    var rePwa=new RegExp('<'+'script[^>]*id="vite-plugin-pwa:register-(?:dev-)?sw"[^>]*>[\\s\\S]*?</scr'+'ipt>','gi');
+    base=base
+      .replace(/<link[^>]*rel="manifest"[^>]*>/gi,'')
+      .replace(rePwa,'');
     return injectBakedCms(base);
   }
   function triggerBlobDownload(blob,filename,fallbackUrl,statusEl,linkBoxEl){
@@ -1937,6 +1977,32 @@ addEventListener('pagehide',()=>{tm.forEach(clearTimeout);tm=[];if(url)URL.revok
 (function(){
   var stage=document.getElementById('gbIntroStage');
   if(!stage)return;
+  var coverImgEl=document.querySelector('.gb-cover-img');
+  (function initCoverFallback(){
+    if(!coverImgEl)return;
+    var rel='assets/aistudio/'+'file_000000007f3c8211bf793ff19d3f3cbf_284066ac.png';
+    var pubRel='public/'+rel;
+    var candidates=['./'+rel,'/genbookdunia/'+rel,'./'+pubRel,'/genbookdunia/'+pubRel,'/'+rel,'/'+pubRel];
+    var idx=0;
+    function syncCover(url){
+      window.__gbResolvedCoverUrl=url;
+      stage.style.setProperty('--gb-cover',"url('"+url+"')");
+    }
+    function tryNext(){
+      while(idx<candidates.length){
+        var c=candidates[idx++];
+        if(c&&coverImgEl.getAttribute('src')!==c){coverImgEl.src=c;return;}
+      }
+    }
+    coverImgEl.addEventListener('load',function(){
+      if(coverImgEl.naturalWidth>0)syncCover(coverImgEl.getAttribute('src')||coverImgEl.src);
+    });
+    coverImgEl.addEventListener('error',tryNext);
+    if(coverImgEl.complete){
+      if(coverImgEl.naturalWidth>0)syncCover(coverImgEl.getAttribute('src')||coverImgEl.src);
+      else tryNext();
+    }
+  })();
   var leaf=document.getElementById('gbBookLeaf');
   var canvas=document.getElementById('gbIntroParticles');
   var coverCanvas=document.getElementById('gbCoverCanvas');
